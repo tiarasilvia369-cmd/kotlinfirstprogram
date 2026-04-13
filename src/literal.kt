@@ -1,19 +1,12 @@
 fun main(args: Array<String>) {
-    println("Welcome to calculator")
-
-    println("Enter the first number:")
-    val a = readLine()!!.toDouble()
-    println("Enter the second number:")
-    val b = readLine()!!.toDouble()
-
-    val sum = a + b
-    val difference = a - b
-    val product = a * b
-    val quotient = a / b
-
-    println("Sum: ${sum}")
-    println("Difference: ${difference}")
-    println("Product: ${product}")
-    println("Quotient: ${quotient}")
-    println("Thank you for using calculator.")
+    var intLiteral = 5
+    var doubleLiteral = .02
+    var stringLiteral = "Hello"
+    var charLiteral = '1'
+    var boolLiteral = true
+    println("intLiteral = " + intLiteral)
+    println("doubleLiteral = " + doubleLiteral)
+    println("stringLiteral = " + stringLiteral)
+    println("charLiteral = " + charLiteral)
+    println("boolLiteral = " + boolLiteral)
 }
